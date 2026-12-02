@@ -1,0 +1,288 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — Crave Culture Café &amp; Kitchen</title>
+  <meta name="description" content="Sign in to your Crave Culture Café &amp; Kitchen account to track orders or access the Admin Console.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#263D32',
+        'warm-cream': '#F5EBDD',
+        'coffee-brown': '#604633',
+        'muted-gold': '#C4A46A',
+        'soft-white': '#FFFDF9',
+        'success': '#2E6B4E',
+        'on-success': '#FFFFFF',
+        'warning': '#9A6700',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#263D32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCE9E1',
+        'light-on-primary-container': '#10271D',
+        'light-secondary': '#604633',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F5EBDD',
+        'light-on-secondary-container': '#3B2719',
+        'light-tertiary': '#745A28',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEFD7',
+        'light-on-tertiary-container': '#412D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFDF9',
+        'light-on-background': '#1F1B13',
+        'light-surface': '#FFFDF9',
+        'light-surface-dim': '#E2D9CB',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF2E4',
+        'light-surface-container': '#F5EBDD',
+        'light-surface-container-high': '#EBE1D3',
+        'light-surface-container-highest': '#E2D9CB',
+        'light-on-surface': '#1F1B13',
+        'light-surface-variant': '#DEE4DE',
+        'light-on-surface-variant': '#424844',
+        'light-outline': '#727974',
+        'light-outline-variant': '#C2C8C3',
+        'light-inverse-surface': '#353027',
+        'light-inverse-on-surface': '#F9EFE1',
+        'light-inverse-primary': '#B2CDBD',
+        'dark-primary': '#B2CDBD',
+        'dark-on-primary': '#1E352A',
+        'dark-primary-container': '#263D32',
+        'dark-on-primary-container': '#DCE9E1',
+        'dark-secondary': '#E4BFA7',
+        'dark-on-secondary': '#422B1A',
+        'dark-secondary-container': '#5B412F',
+        'dark-on-secondary-container': '#FFEDE3',
+        'dark-tertiary': '#E4C285',
+        'dark-on-tertiary': '#412D00',
+        'dark-tertiary-container': '#4A3504',
+        'dark-on-tertiary-container': '#FFEFD7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#17130B',
+        'dark-on-background': '#EBE1D3',
+        'dark-surface': '#17130B',
+        'dark-surface-dim': '#17130B',
+        'dark-surface-bright': '#3E392F',
+        'dark-surface-container-lowest': '#110E06',
+        'dark-surface-container-low': '#1F1B13',
+        'dark-surface-container': '#231F17',
+        'dark-surface-container-high': '#2E2920',
+        'dark-surface-container-highest': '#39342B',
+        'dark-on-surface': '#EBE1D3',
+        'dark-surface-variant': '#424844',
+        'dark-on-surface-variant': '#C2C8C3',
+        'dark-outline': '#8C928D',
+        'dark-outline-variant': '#424844',
+        'dark-inverse-surface': '#EBE1D3',
+        'dark-inverse-on-surface': '#353027',
+        'dark-inverse-primary': '#4C6457',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col items-center justify-center p-gutter-md lg:p-gutter-xl" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="w-full max-w-md flex flex-col gap-gutter-lg">
+      <!-- Back Link -->
+      <a href="../home/Home.html" class="self-start inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        <span>Back to Crave Culture</span>
+      </a>
+
+      <!-- Centered Auth Card -->
+      <main class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col items-center text-center gap-gutter-sm">
+          <span class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_cafe</span>
+          </span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+            Welcome Back
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Sign in to track your café orders or manage operations.
+          </p>
+        </div>
+
+        <!-- Role Toggle -->
+        <div class="grid grid-cols-2 gap-gutter-xs p-1 rounded-full bg-light-surface-container border border-light-outline-variant">
+          <button type="button" id="role-guest" class="py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change">Guest Account</button>
+          <button type="button" id="role-admin" class="py-2 rounded-full text-light-on-surface font-label text-label-sm transition-colors duration-state-change">Admin Console</button>
+        </div>
+
+        <form id="login-form" class="flex flex-col gap-gutter-md" novalidate>
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Email address</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3 text-light-outline text-title-md" aria-hidden="true">mail</span>
+              <input id="login-email" type="email" required inputmode="email" autocomplete="email" placeholder="you@example.com" class="w-full pl-10 pr-gutter-md py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Password</span>
+              <button type="button" id="forgot-btn" class="font-label text-label-sm text-light-primary hover:underline">Forgot password?</button>
+            </div>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3 text-light-outline text-title-md" aria-hidden="true">lock</span>
+              <input id="login-password" type="password" required autocomplete="current-password" placeholder="Enter your password" class="w-full pl-10 pr-12 py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <button type="button" id="toggle-pw" aria-label="Show password" class="absolute right-3 text-light-outline hover:text-light-on-surface">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <p id="login-error" class="hidden text-body-md text-light-error font-label" role="alert"></p>
+          <p id="login-status" class="hidden text-body-md text-success font-label" role="status"></p>
+
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full h-11 px-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" id="login-submit-label">Sign In as Guest</span>
+          </button>
+        </form>
+
+        <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between text-body-md text-light-on-surface-variant">
+          <span>Prototype navigation:</span>
+          <div class="flex items-center gap-gutter-md">
+            <a href="../order-online/OrderOnline.html" class="font-label text-label-sm text-light-primary hover:underline">Order Online</a>
+            <a href="../admin/AdminDashboard.html" class="font-label text-label-sm text-light-primary hover:underline">Admin Dashboard</a>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      let role = 'guest';
+      const roleGuest = document.getElementById('role-guest');
+      const roleAdmin = document.getElementById('role-admin');
+      const submitLabel = document.getElementById('login-submit-label');
+      const pwInput = document.getElementById('login-password');
+      const togglePw = document.getElementById('toggle-pw');
+      const errEl = document.getElementById('login-error');
+      const statusEl = document.getElementById('login-status');
+
+      roleGuest.addEventListener('click', () => {
+        role = 'guest';
+        roleGuest.className = 'py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change';
+        roleAdmin.className = 'py-2 rounded-full text-light-on-surface font-label text-label-sm transition-colors duration-state-change';
+        submitLabel.textContent = 'Sign In as Guest';
+      });
+
+      roleAdmin.addEventListener('click', () => {
+        role = 'admin';
+        roleAdmin.className = 'py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change';
+        roleGuest.className = 'py-2 rounded-full text-light-on-surface font-label text-label-sm transition-colors duration-state-change';
+        submitLabel.textContent = 'Sign In to Admin';
+      });
+
+      togglePw.addEventListener('click', () => {
+        const isHidden = pwInput.type === 'password';
+        pwInput.type = isHidden ? 'text' : 'password';
+        togglePw.querySelector('span').textContent = isHidden ? 'visibility_off' : 'visibility';
+        togglePw.setAttribute('aria-label', isHidden ? 'Hide password' : 'Show password');
+      });
+
+      document.getElementById('forgot-btn').addEventListener('click', () => {
+        errEl.classList.add('hidden');
+        statusEl.textContent = 'Password reset requires Supabase Auth configuration.';
+        statusEl.classList.remove('hidden');
+      });
+
+      document.getElementById('login-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        errEl.classList.add('hidden');
+        statusEl.classList.add('hidden');
+        const email = document.getElementById('login-email').value.trim();
+        const pw = pwInput.value;
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || pw.length < 6) {
+          errEl.textContent = 'Please enter a valid email address and a password of at least 6 characters.';
+          errEl.classList.remove('hidden');
+          return;
+        }
+        window.location.href = role === 'admin' ? '../admin/AdminDashboard.html' : '../order-online/OrderOnline.html';
+      });
+    })();
+  </script>
+
+
+</body></html>

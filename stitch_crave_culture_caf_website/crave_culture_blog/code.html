@@ -1,0 +1,416 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Crave Culture Café &amp; Kitchen</title>
+  <meta name="description" content="Read stories on Gen-Z café culture, multi-cuisine pairings, iced coffee and matcha trends, and date-night dining at Crave Culture.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#263D32',
+        'warm-cream': '#F5EBDD',
+        'coffee-brown': '#604633',
+        'muted-gold': '#C4A46A',
+        'soft-white': '#FFFDF9',
+        'success': '#2E6B4E',
+        'on-success': '#FFFFFF',
+        'warning': '#9A6700',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#263D32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCE9E1',
+        'light-on-primary-container': '#10271D',
+        'light-secondary': '#604633',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F5EBDD',
+        'light-on-secondary-container': '#3B2719',
+        'light-tertiary': '#745A28',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEFD7',
+        'light-on-tertiary-container': '#412D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFDF9',
+        'light-on-background': '#1F1B13',
+        'light-surface': '#FFFDF9',
+        'light-surface-dim': '#E2D9CB',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF2E4',
+        'light-surface-container': '#F5EBDD',
+        'light-surface-container-high': '#EBE1D3',
+        'light-surface-container-highest': '#E2D9CB',
+        'light-on-surface': '#1F1B13',
+        'light-surface-variant': '#DEE4DE',
+        'light-on-surface-variant': '#424844',
+        'light-outline': '#727974',
+        'light-outline-variant': '#C2C8C3',
+        'light-inverse-surface': '#353027',
+        'light-inverse-on-surface': '#F9EFE1',
+        'light-inverse-primary': '#B2CDBD',
+        'dark-primary': '#B2CDBD',
+        'dark-on-primary': '#1E352A',
+        'dark-primary-container': '#263D32',
+        'dark-on-primary-container': '#DCE9E1',
+        'dark-secondary': '#E4BFA7',
+        'dark-on-secondary': '#422B1A',
+        'dark-secondary-container': '#5B412F',
+        'dark-on-secondary-container': '#FFEDE3',
+        'dark-tertiary': '#E4C285',
+        'dark-on-tertiary': '#412D00',
+        'dark-tertiary-container': '#4A3504',
+        'dark-on-tertiary-container': '#FFEFD7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#17130B',
+        'dark-on-background': '#EBE1D3',
+        'dark-surface': '#17130B',
+        'dark-surface-dim': '#17130B',
+        'dark-surface-bright': '#3E392F',
+        'dark-surface-container-lowest': '#110E06',
+        'dark-surface-container-low': '#1F1B13',
+        'dark-surface-container': '#231F17',
+        'dark-surface-container-high': '#2E2920',
+        'dark-surface-container-highest': '#39342B',
+        'dark-on-surface': '#EBE1D3',
+        'dark-surface-variant': '#424844',
+        'dark-on-surface-variant': '#C2C8C3',
+        'dark-outline': '#8C928D',
+        'dark-outline-variant': '#424844',
+        'dark-inverse-surface': '#EBE1D3',
+        'dark-inverse-on-surface': '#353027',
+        'dark-inverse-primary': '#4C6457',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Site Header & Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../home/Home.html" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-md">
+          <span class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_cafe</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-tight">Crave Culture</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Café &amp; Kitchen</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../home/Home.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Home</a>
+          <a href="../about/AboutUs.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">About Us</a>
+          <a href="../menu/OurMenu.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Our Menu</a>
+          <a href="../order-online/OrderOnline.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Order Online</a>
+          <a href="Blog.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Blog</a>
+          <a href="../gallery/Gallery.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Gallery</a>
+          <a href="../contact/ContactUs.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact Us</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../order-online/OrderOnline.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm h-11 px-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-on-primary-container">
+            <span data-design-text-token="label-lg">Order Now</span>
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle mobile navigation" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface px-gutter-md py-gutter-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-sm">
+          <a href="../home/Home.html" class="py-2 font-label text-label-lg text-light-on-surface">Home</a>
+          <a href="../about/AboutUs.html" class="py-2 font-label text-label-lg text-light-on-surface">About Us</a>
+          <a href="../menu/OurMenu.html" class="py-2 font-label text-label-lg text-light-on-surface">Our Menu</a>
+          <a href="../order-online/OrderOnline.html" class="py-2 font-label text-label-lg text-light-on-surface">Order Online</a>
+          <a href="Blog.html" class="py-2 font-label text-label-lg text-light-primary">Blog</a>
+          <a href="../gallery/Gallery.html" class="py-2 font-label text-label-lg text-light-on-surface">Gallery</a>
+          <a href="../contact/ContactUs.html" class="py-2 font-label text-label-lg text-light-on-surface">Contact Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-xl py-section">
+      <!-- Listing View -->
+      <div id="blog-listing-view" class="flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-prose">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">The Crave Journal</span>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface">
+            Stories, Brews &amp; Café Culture
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+            Click any article to read the full story, kitchen notes, and pairing suggestions.
+          </p>
+        </div>
+
+        <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch"></div>
+      </div>
+
+      <!-- Article Reader View -->
+      <article id="blog-article-view" class="hidden max-w-3xl mx-auto flex flex-col gap-gutter-lg">
+        <button type="button" id="back-to-blog" class="self-start inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Back to All Articles</span>
+        </button>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span id="article-meta" data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary"></span>
+          <h1 id="article-title" data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface"></h1>
+          <p id="article-author" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"></p>
+        </div>
+
+        <img id="article-img" src alt class="w-full aspect-[16/9] object-cover rounded-xl border border-light-outline-variant">
+
+        <div id="article-body" class="flex flex-col gap-gutter-md text-body-lg text-light-on-surface leading-relaxed"></div>
+
+        <div class="pt-gutter-lg border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+          <a href="../menu/OurMenu.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm h-11 px-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Explore Our Menu</span>
+          </a>
+          <a href="../order-online/OrderOnline.html" class="font-label text-label-lg text-light-primary hover:underline">Order Online →</a>
+        </div>
+      </article>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-light-primary text-light-on-primary py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">Crave Culture</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container">Good Food. Great Mood. Multi-cuisine café &amp; kitchen crafted for everyday moments.</p>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Explore</h3>
+          <a href="../home/Home.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">Home</a>
+          <a href="../about/AboutUs.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">About Us</a>
+          <a href="../menu/OurMenu.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">Our Menu</a>
+          <a href="Blog.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">Blog</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Visit</h3>
+          <a href="../gallery/Gallery.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">Gallery</a>
+          <a href="../contact/ContactUs.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">Contact Us</a>
+          <a href="../order-online/OrderOnline.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">Order Online</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Hours</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container">9:00 AM – 11:00 PM Daily</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container">Instagram • Facebook • X</p>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl mt-gutter-xl pt-gutter-lg border-t border-light-on-primary-container flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-body-md text-light-primary-container">
+        <span>© 2026 Crave Culture Café &amp; Kitchen.</span>
+        <div class="flex items-center gap-gutter-md">
+          <a href="#footer" class="hover:text-light-on-primary">Privacy Policy</a>
+          <a href="#footer" class="hover:text-light-on-primary">Terms</a>
+          <a href="#footer" class="hover:text-light-on-primary">Refund Policy</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="194070d4360cce25===../../images/cafe_ambience.jpg|||c47705d140ed0f20===../../images/hero_cafe_table.jpg|||b05395c1d9d170c3===../../images/dish_paneer_butter_masala.jpg|||d2fae4c7f6db7e27===../../images/dish_chocolate_brownie.jpg|||d0a2cae45775f57b===../../images/dish_farmhouse_pizza.jpg|||1882a5d2503ef26d===../../images/blog_iced_coffee.jpg">
+    (function () {
+      const POSTS = [
+        {
+          slug: 'why-crave-culture-favourite-cafe-spot',
+          tag: 'Café Guide • 4 min read',
+          title: 'Why Crave Culture Is Becoming Your New Favourite Café Spot',
+          author: 'By Crave Culture Editorial Team · Nov 2026',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDXQpp-7hywe8Y9coBDolCegEy89a3Vl7tGiOy1HTf_uCxBbkDyCSscYi6yaZxMlZvYTIPxpiK9QlE8vStccZN-7JcvUMoeF-e_j8cPlOlGa21detT0LBwOOeOlVubhLnbvH6hKJh_qI7pJLk_Nm9_Qy_XZKDhmz26BT-73_sMUEFpoPp_2MVigIKMf4VvnU50yAX-qTnz3fiJ_3kmoNSdO54Z3OPjPb9g5FyFPz-zLPZLft-GYrw',
+          excerpt: 'Warm lighting, reliable Wi-Fi, and six multi-cuisine kitchens under one welcoming roof.',
+          sections: [
+            { h2: 'More Than Just a Coffee Run', p: 'Whether you are dropping in between classes or wrapping up a remote workday, the space adapts to your pace without rushing your table.' },
+            { h2: 'Multi-Cuisine Comfort', p: 'Pair an Iced Matcha Latte with freshly baked Farmhouse Pizza or classic Paneer Butter Masala—made fresh to order every time.' }
+          ]
+        },
+        {
+          slug: 'gen-z-cafe-culture-more-than-just-food',
+          tag: 'Café Life • 5 min read',
+          title: 'Gen-Z Café Culture: More Than Just Food',
+          author: 'By Crave Culture Editorial Team · Nov 2026',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrCves4w0GEzYgGOv1Karqz7mUhaPILXUHwak6lnKlE18ZTyIBmAnwVmsQrC6gvLNIbdFSomCYcDBuiyJo3k8N4ER680MIOPTiqQCJxKBekHV5UELKiEPMyQMBqmxEnCLgPTKkpC_Qo0_l6C8IapyOkRsCSV3Hh4ow7wZR-QI_NzlrDY2ZnihF2FaqlgBEe772IEr7n9Wukt5eCVFo4_RYtAbZ2WhcLFK3y01U6DVMLvM4qXlqlXz-Enjg',
+          excerpt: 'How modern cafés became the third place for remote work, creative catch-ups, and comfort food.',
+          sections: [
+            { h2: 'The Rise of the Third Place', p: 'Cafés today bridge home and campus—offering playlist-driven energy, power outlets at every booth, and shareable plates.' },
+            { h2: 'Aesthetic Meets Honest Value', p: 'Great plating should not mean inflated prices. Our menu is built for everyday hangouts.' }
+          ]
+        },
+        {
+          slug: 'exploring-best-multi-cuisine-food-experience',
+          tag: 'Kitchen Notes • 4 min read',
+          title: 'Exploring the Best Multi-Cuisine Food Experience',
+          author: 'By Chef Desk · Nov 2026',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrCqMgOhtCsopv65_96v14f7ziJ3JX1GoIYhbGn0Wemw-nfGL6zib3e7L2PlhyUtftmmKxzRZK6Zh3J3xHvrFfU8BszUDk1PPWdJ4E8ku3roTw0NNMkNEz34CC5y3ckRsrEpHY1_tLhTHCIJi6M5z-Hr5552WAM1U1eKYkdrTsp9qlj0H0AVxazd0IS2wUL7pJvinb4wGeezk7WU7TaYs6Cjbe5mFh8Zz13QlCUdp7jt_8GO5ZnWJgdinrDISmH3QXk7oTw',
+          excerpt: 'From tandoori naan and wok-tossed noodles to crisp dosas—how we keep every kitchen authentic.',
+          sections: [
+            { h2: 'Dedicated Stations, Fresh Ingredients', p: 'Each cuisine station operates with its own spices, doughs, and batters so flavours stay distinct and true.' }
+          ]
+        },
+        {
+          slug: 'perfect-cafe-date-food-coffee-good-vibes',
+          tag: 'Date Night • 3 min read',
+          title: 'The Perfect Café Date: Food, Coffee and Good Vibes',
+          author: 'By Crave Culture Editorial Team · Nov 2026',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDda7E7ouzPjt1R0tmPn2gfIqkySXbKItIPgTqid0dQG3OUo0Mc9FfWnyrnus7PB4ehAtKYA2JVMkx_a1bTLpcm91WP2y1iTieEpENXbD_E5fvFTCaIl5cUpjQ0S7OmeDlNZjo8PyGdkBDV66z9JxrXAq0ujAAa2YDVeZj3Ql--YV6_Mp7Ud7ZkVRfZBSZUUW6deLI8UViO_mzgr_RWt77BKIq-B6nJ8GgmcpkjVxU5sAfDvxYQOMPYrbDlPRlF-VU',
+          excerpt: 'Sharing wood-fired pizza, warm chocolate brownies, and unhurried conversation.',
+          sections: [
+            { h2: 'The Ideal Shareable Order', p: 'Start with Garlic Bread and Iced Mocha, split a Farmhouse Pizza, and finish with our warm Chocolate Brownie.' }
+          ]
+        },
+        {
+          slug: 'instagram-worthy-cafe-experiences-food-trends',
+          tag: 'Trends • 4 min read',
+          title: 'Instagram-Worthy Café Experiences and Food Trends',
+          author: 'By Crave Culture Editorial Team · Nov 2026',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrAr4P-ZDI3XNcVqOBL35V4EFMkEfHlQEB0Zt6et_bDKQ8xbsfsv_QHu1_YYfn6JmhLZO27efgGX2NVjueOB1NCtVWDG8C1a0CTuy0jXeSRMyd7CXXciY64n0MYemgvmRJTJ0tL0l3U_Tp8nqhJqysXMFOIhaRwCPlkPZgmrWctXQa2BRXgAhJJu6_4yLDENcErgw9OenC2KXGjUdXEJ2hrMZAatXXDKzbiUg1iG5tguEV4w_BPcbGuQHQfSeAA',
+          excerpt: 'Natural daylight, ceramic plating, and colourful beverages that look as good as they taste.',
+          sections: [
+            { h2: 'Crafted for Daylight', p: 'Warm Cream ceramics and Forest Green accents let the vibrant colours of fresh basil, saffron, and matcha shine.' }
+          ]
+        },
+        {
+          slug: 'iced-coffee-to-matcha-beverage-trends',
+          tag: 'Beverage Trends • 4 min read',
+          title: 'From Iced Coffee to Matcha: Beverage Trends You Should Try',
+          author: 'By Espresso Bar · Nov 2026',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrBE-hPYKxXNsjBBRgOvGIfzaLKX2psNlg0iwO13mrVvmdAdOpwHLJWWQu_lP7XnNfga_uHPhLx4PUtWcw2GejSZysoozXnGZVjuKPRRi3xGb_1RzKcar7EjDEcWCxu3sz9y6PpGJdTOw5yf_Nu7Raxddha8Kbf9DpAiqqcd1nMNijZWNzVb0lz8G-wdZffMIfzHVSDlRF8UGs3RbUyS5wA5JSuloT44eCZtcv0xTuFTG05Map5YARGu0g',
+          excerpt: 'Why cold-whisked matcha and slow-steeped iced mochas lead afternoon coffee runs.',
+          sections: [
+            { h2: 'Matcha Meets Espresso', p: 'Our Iced Matcha Latte and classic Cold Coffee remain the top two afternoon picks across all tables.' }
+          ]
+        }
+      ];
+
+      const grid = document.getElementById('blog-grid');
+      const listingView = document.getElementById('blog-listing-view');
+      const articleView = document.getElementById('blog-article-view');
+
+      grid.innerHTML = POSTS.map((post, idx) => `
+        <button type="button" data-open-post="${idx}" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left group h-full rounded-lg bg-light-surface-container border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md hover:bg-light-surface-container-high transition-colors duration-state-change">
+          <div class="flex flex-col gap-gutter-sm">
+            <img src="${post.img}" alt="${post.title}" class="w-full aspect-[16/9] object-cover rounded-md" loading="lazy">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">${post.tag}</span>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">${post.title}</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">${post.excerpt}</p>
+          </div>
+          <span class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary">
+            <span>Read Article</span>
+            <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+          </span>
+        </button>
+      `).join('');
+
+      grid.querySelectorAll('[data-open-post]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const post = POSTS[Number(btn.getAttribute('data-open-post'))];
+          document.getElementById('article-meta').textContent = post.tag;
+          document.getElementById('article-title').textContent = post.title;
+          document.getElementById('article-author').textContent = post.author;
+          const imgEl = document.getElementById('article-img');
+          imgEl.src = post.img;
+          imgEl.alt = post.title;
+          document.getElementById('article-body').innerHTML = post.sections.map(s => `
+            <h2 class="font-headline text-headline-md text-light-on-surface mt-2">${s.h2}</h2>
+            <p class="text-body-lg text-light-on-surface-variant">${s.p}</p>
+          `).join('');
+          listingView.classList.add('hidden');
+          articleView.classList.remove('hidden');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+
+      document.getElementById('back-to-blog').addEventListener('click', () => {
+        articleView.classList.add('hidden');
+        listingView.classList.remove('hidden');
+      });
+
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      if (mobileToggle && mobileDrawer) {
+        mobileToggle.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+      }
+    })();
+  </script>
+
+
+</body></html>

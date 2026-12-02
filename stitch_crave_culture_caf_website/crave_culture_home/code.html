@@ -1,0 +1,863 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crave Culture Café &amp; Kitchen — Good Food. Great Mood.</title>
+  <meta name="description" content="Crave Culture Café &amp; Kitchen serves multi-cuisine comfort food—Indian, Chinese, Italian, South Indian, artisanal beverages, and desserts—in a warm, contemporary café setting.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#263D32',
+        'warm-cream': '#F5EBDD',
+        'coffee-brown': '#604633',
+        'muted-gold': '#C4A46A',
+        'soft-white': '#FFFDF9',
+        'success': '#2E6B4E',
+        'on-success': '#FFFFFF',
+        'warning': '#9A6700',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#263D32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCE9E1',
+        'light-on-primary-container': '#10271D',
+        'light-secondary': '#604633',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F5EBDD',
+        'light-on-secondary-container': '#3B2719',
+        'light-tertiary': '#745A28',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEFD7',
+        'light-on-tertiary-container': '#412D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFDF9',
+        'light-on-background': '#1F1B13',
+        'light-surface': '#FFFDF9',
+        'light-surface-dim': '#E2D9CB',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF2E4',
+        'light-surface-container': '#F5EBDD',
+        'light-surface-container-high': '#EBE1D3',
+        'light-surface-container-highest': '#E2D9CB',
+        'light-on-surface': '#1F1B13',
+        'light-surface-variant': '#DEE4DE',
+        'light-on-surface-variant': '#424844',
+        'light-outline': '#727974',
+        'light-outline-variant': '#C2C8C3',
+        'light-inverse-surface': '#353027',
+        'light-inverse-on-surface': '#F9EFE1',
+        'light-inverse-primary': '#B2CDBD',
+        'dark-primary': '#B2CDBD',
+        'dark-on-primary': '#1E352A',
+        'dark-primary-container': '#263D32',
+        'dark-on-primary-container': '#DCE9E1',
+        'dark-secondary': '#E4BFA7',
+        'dark-on-secondary': '#422B1A',
+        'dark-secondary-container': '#5B412F',
+        'dark-on-secondary-container': '#FFEDE3',
+        'dark-tertiary': '#E4C285',
+        'dark-on-tertiary': '#412D00',
+        'dark-tertiary-container': '#4A3504',
+        'dark-on-tertiary-container': '#FFEFD7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#17130B',
+        'dark-on-background': '#EBE1D3',
+        'dark-surface': '#17130B',
+        'dark-surface-dim': '#17130B',
+        'dark-surface-bright': '#3E392F',
+        'dark-surface-container-lowest': '#110E06',
+        'dark-surface-container-low': '#1F1B13',
+        'dark-surface-container': '#231F17',
+        'dark-surface-container-high': '#2E2920',
+        'dark-surface-container-highest': '#39342B',
+        'dark-on-surface': '#EBE1D3',
+        'dark-surface-variant': '#424844',
+        'dark-on-surface-variant': '#C2C8C3',
+        'dark-outline': '#8C928D',
+        'dark-outline-variant': '#424844',
+        'dark-inverse-surface': '#EBE1D3',
+        'dark-inverse-on-surface': '#353027',
+        'dark-inverse-primary': '#4C6457',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Site Header & Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Mark -->
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-md">
+          <span class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_cafe</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-tight">Crave Culture</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Café &amp; Kitchen</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="Home.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Home</a>
+          <a href="../about/AboutUs.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">About Us</a>
+
+          <!-- Our Menu Dropdown -->
+          <div class="relative" id="desktop-menu-dropdown-wrap">
+            <button type="button" id="desktop-menu-trigger" aria-expanded="false" aria-controls="desktop-menu-panel" class="inline-flex items-center gap-1 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-md py-1">
+              <span data-design-text-token="label-lg">Our Menu</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="desktop-menu-panel" class="hidden absolute left-0 top-full mt-2 w-56 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-lg py-2 z-50">
+              <a href="../cuisine/CuisineDetail.html" class="block px-gutter-md py-2.5 text-body-md text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">Indian</a>
+              <a href="../cuisine/CuisineDetail.html" class="block px-gutter-md py-2.5 text-body-md text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">Chinese</a>
+              <a href="../cuisine/CuisineDetail.html" class="block px-gutter-md py-2.5 text-body-md text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">Italian</a>
+              <a href="../cuisine/CuisineDetail.html" class="block px-gutter-md py-2.5 text-body-md text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">South Indian</a>
+              <a href="../cuisine/CuisineDetail.html" class="block px-gutter-md py-2.5 text-body-md text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">Beverages</a>
+              <a href="../cuisine/CuisineDetail.html" class="block px-gutter-md py-2.5 text-body-md text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">Desserts</a>
+            </div>
+          </div>
+
+          <a href="../order-online/OrderOnline.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Order Online</a>
+          <a href="../blog/Blog.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Blog</a>
+          <a href="../gallery/Gallery.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Gallery</a>
+          <a href="../contact/ContactUs.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact Us</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- Cart Trigger -->
+          <div class="relative">
+            <!-- COMPONENT: button-icon -->
+            <button id="cart-open-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open shopping cart" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-95">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            </button>
+            <!-- COMPONENT: badge-numeric -->
+            <span id="cart-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" aria-hidden="true" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">0</span>
+            </span>
+          </div>
+
+          <a href="../order-online/OrderOnline.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm h-11 px-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-95">
+            <span data-design-text-token="label-lg">Order Now</span>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle mobile navigation" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface px-gutter-md py-gutter-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-sm">
+          <a href="Home.html" class="py-2 font-label text-label-lg text-light-primary">Home</a>
+          <a href="../about/AboutUs.html" class="py-2 font-label text-label-lg text-light-on-surface">About Us</a>
+          <button type="button" id="mobile-cuisine-toggle" class="py-2 flex items-center justify-between font-label text-label-lg text-light-on-surface">
+            <span>Our Menu</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+          </button>
+          <div id="mobile-cuisine-list" class="hidden pl-gutter-md flex flex-col gap-gutter-xs border-l border-light-outline-variant">
+            <a href="../cuisine/CuisineDetail.html" class="py-1.5 text-body-md text-light-on-surface-variant">Indian</a>
+            <a href="../cuisine/CuisineDetail.html" class="py-1.5 text-body-md text-light-on-surface-variant">Chinese</a>
+            <a href="../cuisine/CuisineDetail.html" class="py-1.5 text-body-md text-light-on-surface-variant">Italian</a>
+            <a href="../cuisine/CuisineDetail.html" class="py-1.5 text-body-md text-light-on-surface-variant">South Indian</a>
+            <a href="../cuisine/CuisineDetail.html" class="py-1.5 text-body-md text-light-on-surface-variant">Beverages</a>
+            <a href="../cuisine/CuisineDetail.html" class="py-1.5 text-body-md text-light-on-surface-variant">Desserts</a>
+          </div>
+          <a href="../order-online/OrderOnline.html" class="py-2 font-label text-label-lg text-light-on-surface">Order Online</a>
+          <a href="../blog/Blog.html" class="py-2 font-label text-label-lg text-light-on-surface">Blog</a>
+          <a href="../gallery/Gallery.html" class="py-2 font-label text-label-lg text-light-on-surface">Gallery</a>
+          <a href="../contact/ContactUs.html" class="py-2 font-label text-label-lg text-light-on-surface">Contact Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- 1. Hero Section -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl lg:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <!-- COMPONENT: badge-status -->
+            <div>
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-secondary-container font-label text-label-sm">
+                <span class="w-2 h-2 rounded-full bg-muted-gold" aria-hidden="true"></span>
+                <span data-design-text-token="label-sm">Multi-Cuisine Café &amp; Kitchen</span>
+              </span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              Good Food. Great Mood.
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              From wood-fired Italian pizzas and comforting Indian curries to crisp South Indian dosas and iced matcha lattes—Crave Culture is your everyday spot for unhurried meals and good company.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <!-- COMPONENT: button-primary -->
+              <a href="../order-online/OrderOnline.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm h-11 px-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-95">
+                <span data-design-text-token="label-lg">Order Now</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="../menu/OurMenu.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm h-11 px-gutter-lg rounded-full bg-light-surface-container text-light-on-secondary-container border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary active:scale-95">
+                <span data-design-text-token="label-lg">Explore Our Menu</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-xl overflow-hidden bg-light-surface-container border border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCves4w0GEzYgGOv1Karqz7mUhaPILXUHwak6lnKlE18ZTyIBmAnwVmsQrC6gvLNIbdFSomCYcDBuiyJo3k8N4ER680MIOPTiqQCJxKBekHV5UELKiEPMyQMBqmxEnCLgPTKkpC_Qo0_l6C8IapyOkRsCSV3Hh4ow7wZR-QI_NzlrDY2ZnihF2FaqlgBEe772IEr7n9Wukt5eCVFo4_RYtAbZ2WhcLFK3y01U6DVMLvM4qXlqlXz-Enjg" alt="Sunlit Crave Culture café table with artisanal iced coffee, margherita pizza, and fresh pasta" class="w-full aspect-[16/10] object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Popular Dishes -->
+      <section id="popular-dishes" class="bg-light-surface-container-low py-section border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+                Popular Dishes
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+                Guest favourites freshly prepared across our kitchen and espresso bar.
+              </p>
+            </div>
+            <a href="#cuisines" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+              <span>Browse All 6 Cuisines</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Dish 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqMgOhtCsopv65_96v14f7ziJ3JX1GoIYhbGn0Wemw-nfGL6zib3e7L2PlhyUtftmmKxzRZK6Zh3J3xHvrFfU8BszUDk1PPWdJ4E8ku3roTw0NNMkNEz34CC5y3ckRsrEpHY1_tLhTHCIJi6M5z-Hr5552WAM1U1eKYkdrTsp9qlj0H0AVxazd0IS2wUL7pJvinb4wGeezk7WU7TaYs6Cjbe5mFh8Zz13QlCUdp7jt_8GO5ZnWJgdinrDISmH3QXk7oTw" alt="Paneer Butter Masala served with butter naan" class="w-full aspect-[4/3] object-cover" loading="lazy">
+                <div class="p-gutter-md flex flex-col gap-gutter-sm">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Paneer Butter Masala</h3>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₹295</span>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Char-grilled cottage cheese in velvety tomato-cashew gravy.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-md pb-gutter-md pt-gutter-sm flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="inline-flex items-center gap-1.5 font-label text-label-sm text-success">
+                  <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+                  Veg • Indian
+                </span>
+                <button type="button" data-add-to-cart data-id="paneer-butter-masala" data-name="Paneer Butter Masala" data-price="295" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change active:scale-95">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg">Add</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Dish 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkVlxQoxymxThi6CoZMvs14u_jB9pJo4PImqQQIhtjgi4lBBiPAlI34ddzHZ11awMkbwDVM_qfHE064Cmc0d8gL6glWNoi0UXLUDrtw3FLVO0leWMEtogTbN6x3wtoRiNTTMS4GjTzpjP1nJke9IyLGd-IhxbiSsvhYRxiqW-cRBmCyBg4UbssyjCpyvyd2z9e4TA07M7wErFcNy_LaS6auhufUGfJvd8jMloeo2ocGwrvX8MEj2yaDcEi" alt="Veg Hakka Noodles tossed with crisp peppers" class="w-full aspect-[4/3] object-cover" loading="lazy">
+                <div class="p-gutter-md flex flex-col gap-gutter-sm">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Veg Hakka Noodles</h3>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₹225</span>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Wok-tossed noodles with crisp bell peppers, scallions, and soy.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-md pb-gutter-md pt-gutter-sm flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="inline-flex items-center gap-1.5 font-label text-label-sm text-success">
+                  <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+                  Veg • Chinese
+                </span>
+                <button type="button" data-add-to-cart data-id="veg-hakka-noodles" data-name="Veg Hakka Noodles" data-price="225" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change active:scale-95">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg">Add</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Dish 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAr4P-ZDI3XNcVqOBL35V4EFMkEfHlQEB0Zt6et_bDKQ8xbsfsv_QHu1_YYfn6JmhLZO27efgGX2NVjueOB1NCtVWDG8C1a0CTuy0jXeSRMyd7CXXciY64n0MYemgvmRJTJ0tL0l3U_Tp8nqhJqysXMFOIhaRwCPlkPZgmrWctXQa2BRXgAhJJu6_4yLDENcErgw9OenC2KXGjUdXEJ2hrMZAatXXDKzbiUg1iG5tguEV4w_BPcbGuQHQfSeAA" alt="Wood-fired Farmhouse Pizza" class="w-full aspect-[4/3] object-cover" loading="lazy">
+                <div class="p-gutter-md flex flex-col gap-gutter-sm">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Farmhouse Pizza</h3>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₹345</span>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Hand-stretched crust topped with roasted peppers, olives, and mozzarella.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-md pb-gutter-md pt-gutter-sm flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="inline-flex items-center gap-1.5 font-label text-label-sm text-success">
+                  <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+                  Veg • Italian
+                </span>
+                <button type="button" data-add-to-cart data-id="farmhouse-pizza" data-name="Farmhouse Pizza" data-price="345" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change active:scale-95">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg">Add</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Dish 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtL6RaOFLjwt8nlORxNNC-JKPU_MQvPwFvkcwd5DPMALyWLnjLk8XMPNTtdg28s8SDT1aXD7ov7Mx2xoxwsW0l1rQX6k0xVub6T0gRvnNJPhZT46Mrz0leO72fg6xSWU3HKWghUhQxmCXV4UPt0ycINEf4IsSv-Z_548aNlH2AgCr7tfGwpKWthHsh6f1ktyB6doIAyFJBESO9_XKwmPdG4VWzxUAQ2mJ02XKNvkWIia1S7uaAlMMg4dk" alt="Layered Iced Matcha Latte in ribbed glass" class="w-full aspect-[4/3] object-cover" loading="lazy">
+                <div class="p-gutter-md flex flex-col gap-gutter-sm">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Iced Matcha Latte</h3>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₹215</span>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ceremonial-grade matcha whisked over chilled milk and ice.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-md pb-gutter-md pt-gutter-sm flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="inline-flex items-center gap-1.5 font-label text-label-sm text-success">
+                  <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+                  Veg • Beverages
+                </span>
+                <button type="button" data-add-to-cart data-id="iced-matcha-latte" data-name="Iced Matcha Latte" data-price="215" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change active:scale-95">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg">Add</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Cuisine Category Cards -->
+      <section id="cuisines" class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs max-w-prose">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+            Six Kitchens, One Table
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+            Choose a cuisine to explore signature dishes, customisations, and freshly brewed pairings.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <a href="../cuisine/CuisineDetail.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:bg-light-surface-container-high">
+            <header class="flex items-center justify-between">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Indian</h3>
+              <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Paneer Butter Masala, Dal Makhani, Garlic Naan, and fragrant Veg Biryani.</p>
+          </a>
+
+          <a href="../cuisine/CuisineDetail.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:bg-light-surface-container-high">
+            <header class="flex items-center justify-between">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Chinese</h3>
+              <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Veg Hakka Noodles, Chilli Potato, Manchurian, Spring Rolls, and Schezwan Rice.</p>
+          </a>
+
+          <a href="../cuisine/CuisineDetail.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:bg-light-surface-container-high">
+            <header class="flex items-center justify-between">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Italian</h3>
+              <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Margherita &amp; Cheese Burst Pizzas, White &amp; Red Sauce Pasta, and Garlic Bread.</p>
+          </a>
+
+          <a href="../cuisine/CuisineDetail.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:bg-light-surface-container-high">
+            <header class="flex items-center justify-between">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">South Indian</h3>
+              <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Crisp Masala Dosa, Idli Sambhar, Onion Uttapam, Medu Vada, and Filter Coffee.</p>
+          </a>
+
+          <a href="../cuisine/CuisineDetail.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:bg-light-surface-container-high">
+            <header class="flex items-center justify-between">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Beverages</h3>
+              <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Iced Americano, Cold Coffee, Iced Mocha, Strawberry Smoothie, and Iced Matcha.</p>
+          </a>
+
+          <a href="../cuisine/CuisineDetail.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:bg-light-surface-container-high">
+            <header class="flex items-center justify-between">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Desserts</h3>
+              <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Warm Chocolate Brownie, Cheesecake, Belgian Waffles, Lava Cake, and Sundaes.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- 4. Why Choose Crave Culture (Asymmetric Split) -->
+      <section id="about" class="bg-light-surface-container-low py-section border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5">
+            <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCss3oP6zRFatJgL2GVHjMdHSA6FbWJR_k8NarlSHiyf0Xg2mRe9xNPquf_NoDOqUSPAk17Chsqeeh0q-vzPmqsnOGruY1j9P-DrziwNIP3EXMkwUqcVRAq9ibGAnTyh_3EveLf2choKlhoGGsmxL5K7H0z0jo2_HqiLjK2_i9XDK6q6_3rZ_4WDssfe29P6SDBp4DcvI8ui83CEMrZbAS5I56RiErDsMkbZJIKtGS6wnro-bkZrxzx5OxJEOLEirQ" alt="Warm chocolate brownie with vanilla gelato at Crave Culture" class="w-full aspect-[4/3] object-cover" loading="lazy">
+            </div>
+          </div>
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              Why Choose Crave Culture
+            </h2>
+            <div class="flex flex-col gap-gutter-md">
+              <div class="pb-gutter-md border-b border-light-outline-variant flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Made Fresh to Order</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Every pizza crust, curry base, and espresso shot is prepared fresh when you order—never reheated.</p>
+              </div>
+              <div class="pb-gutter-md border-b border-light-outline-variant flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Built for Long Conversations</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Comfortable seating, warm natural light, and fast Wi-Fi welcome study sessions and group catch-ups.</p>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Premium Craft, Honest Prices</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Thoughtful plating and café-grade ingredients priced for students, young professionals, and families.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Café Ambience & Experience -->
+      <section id="ambience" class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section">
+        <div class="rounded-xl overflow-hidden bg-light-primary text-light-on-primary grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <div class="lg:col-span-7">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXQpp-7hywe8Y9coBDolCegEy89a3Vl7tGiOy1HTf_uCxBbkDyCSscYi6yaZxMlZvYTIPxpiK9QlE8vStccZN-7JcvUMoeF-e_j8cPlOlGa21detT0LBwOOeOlVubhLnbvH6hKJh_qI7pJLk_Nm9_Qy_XZKDhmz26BT-73_sMUEFpoPp_2MVigIKMf4VvnU50yAX-qTnz3fiJ_3kmoNSdO54Z3OPjPb9g5FyFPz-zLPZLft-GYrw" alt="Crave Culture café interior with forest green booths, oak tables, and indoor plants" class="w-full h-full min-h-72 object-cover" loading="lazy">
+          </div>
+          <div class="lg:col-span-5 p-gutter-xl flex flex-col justify-center gap-gutter-lg">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-primary">
+              A Space That Feels Like Yours
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-primary-container text-pretty">
+              Forest green booths, warm oak tables, and sunlit corners designed for afternoon iced coffees, late-evening pasta dates, and weekend family brunches.
+            </p>
+            <div>
+              <a href="#footer" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-surface text-light-on-surface font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Plan Your Visit</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Customer Testimonials -->
+      <section class="bg-light-surface-container-low py-section border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              Loved by Our Guests
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Sample guest stories—configurable from the admin dashboard.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">“My go-to spot between college lectures. The Cold Coffee and Chilli Potato combo never misses, and the playlists are always on point.”</p>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Aarav S.</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">5.0 ★</span>
+              </footer>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">“Finally a café where everyone in the group finds what they want—Masala Dosa for mom, White Sauce Pasta for me, and great desserts.”</p>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Meera K.</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">5.0 ★</span>
+              </footer>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">“Warm lighting, super friendly staff, and the Iced Matcha Latte tastes genuinely balanced. Easily our favourite weekend hangout.”</p>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Rohan &amp; Tanya</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">5.0 ★</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Latest Blog Articles -->
+      <section id="blog" class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              From the Crave Journal
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+              Stories on café culture, seasonal brews, and multi-cuisine pairings.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <a href="../blog/Blog.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBE-hPYKxXNsjBBRgOvGIfzaLKX2psNlg0iwO13mrVvmdAdOpwHLJWWQu_lP7XnNfga_uHPhLx4PUtWcw2GejSZysoozXnGZVjuKPRRi3xGb_1RzKcar7EjDEcWCxu3sz9y6PpGJdTOw5yf_Nu7Raxddha8Kbf9DpAiqqcd1nMNijZWNzVb0lz8G-wdZffMIfzHVSDlRF8UGs3RbUyS5wA5JSuloT44eCZtcv0xTuFTG05Map5YARGu0g" alt="Iced coffee and iced mocha on a sunlit café table" class="w-full aspect-[16/9] object-cover rounded-md" loading="lazy">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Beverage Trends • 4 min read</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">From Iced Coffee to Matcha: Beverage Trends You Should Try</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Why cold-whisked matcha and slow-steeped iced mochas lead afternoon coffee runs.</p>
+            </div>
+            <span class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary">
+              <span>Read Article</span>
+              <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+
+          <a href="../blog/Blog.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Café Life • 5 min read</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Gen-Z Café Culture: More Than Just Food</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">How modern cafés became the third place for remote work and comfort food.</p>
+            </div>
+            <span class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary">
+              <span>Read Article</span>
+              <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+
+          <a href="../blog/Blog.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Kitchen Stories • 3 min read</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">The Perfect Café Date: Food, Coffee and Good Vibes</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Sharing wood-fired pizza, warm chocolate brownies, and unhurried conversation.</p>
+            </div>
+            <span class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary">
+              <span>Read Article</span>
+              <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 8. Newsletter Subscription -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl pb-section">
+        <div class="rounded-xl bg-light-surface-container border border-light-outline-variant p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-prose">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Join Our Table
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Get first dibs on seasonal menu drops, acoustic evenings, and subscriber-only café treats.
+            </p>
+          </div>
+          <form id="newsletter-form" class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm w-full lg:w-auto" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input id="newsletter-email" type="email" required placeholder="you@example.com" class="min-w-64 px-gutter-md py-3 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm h-11 px-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Subscribe</span>
+            </button>
+          </form>
+        </div>
+        <p id="newsletter-feedback" class="hidden mt-gutter-sm text-body-md font-label" role="status"></p>
+      </section>
+    </main>
+
+    <!-- 9. Footer -->
+    <footer id="footer" class="bg-light-primary text-light-on-primary py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">Crave Culture</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container">Good Food. Great Mood. Multi-cuisine café &amp; kitchen crafted for everyday moments.</p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Explore</h3>
+          <a href="Home.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">Home</a>
+          <a href="../about/AboutUs.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">About Us</a>
+          <a href="../menu/OurMenu.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">Our Menu</a>
+          <a href="../blog/Blog.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">Blog</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Cuisines</h3>
+          <a href="../cuisine/CuisineDetail.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">Indian &amp; South Indian</a>
+          <a href="../cuisine/CuisineDetail.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">Chinese &amp; Italian</a>
+          <a href="../cuisine/CuisineDetail.html" class="text-body-md text-light-primary-container hover:text-light-on-primary">Beverages &amp; Desserts</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Visit &amp; Hours</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container">Location: Configurable in Admin</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container">Hours: 9:00 AM – 11:00 PM Daily</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container">Instagram • Facebook • X</p>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl mt-gutter-xl pt-gutter-lg border-t border-light-on-primary-container flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-body-md text-light-primary-container">
+        <span>© 2026 Crave Culture Café &amp; Kitchen.</span>
+        <div class="flex items-center gap-gutter-md">
+          <a href="../legal/LegalPolicies.html" class="hover:text-light-on-primary">Privacy Policy</a>
+          <a href="../legal/LegalPolicies.html" class="hover:text-light-on-primary">Terms</a>
+          <a href="../legal/LegalPolicies.html" class="hover:text-light-on-primary">Refund Policy</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Interactive Shopping Cart Drawer -->
+  <aside id="cart-drawer" aria-label="Shopping Cart" class="hidden fixed inset-0 z-50 flex justify-end bg-light-on-surface/40">
+    <div class="w-full max-w-md bg-light-surface min-h-[1024px] p-gutter-lg flex flex-col justify-between border-l border-light-outline-variant shadow-2xl" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Your Order</h2>
+          <button id="cart-close-btn" type="button" aria-label="Close cart" class="w-10 h-10 rounded-full bg-light-surface-container flex items-center justify-center hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div id="cart-items-list" class="flex flex-col gap-gutter-md">
+          <p class="text-body-md text-light-on-surface-variant">Your cart is empty. Add a dish from Popular Dishes to start your order.</p>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg border-t border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs text-body-md">
+          <div class="flex justify-between">
+            <span class="text-light-on-surface-variant">Subtotal</span>
+            <span id="cart-subtotal" class="tabular-nums font-semibold">₹0</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-light-on-surface-variant">GST (5%)</span>
+            <span id="cart-tax" class="tabular-nums">₹0</span>
+          </div>
+          <div class="flex justify-between pt-gutter-xs border-t border-light-outline-variant text-title-md">
+            <span>Grand Total</span>
+            <span id="cart-total" class="tabular-nums text-light-primary">₹0</span>
+          </div>
+        </div>
+        <button id="checkout-btn" type="button" disabled class="w-full py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container disabled:opacity-50 disabled:cursor-not-allowed transition-colors duration-state-change">
+          Proceed to Checkout
+        </button>
+        <p id="checkout-status" class="hidden text-body-md text-success font-label text-center" role="status"></p>
+      </div>
+    </div>
+  </aside>
+
+  <script>
+    (function () {
+      const menuTrigger = document.getElementById('desktop-menu-trigger');
+      const menuPanel = document.getElementById('desktop-menu-panel');
+      if (menuTrigger && menuPanel) {
+        menuTrigger.addEventListener('click', function () {
+          const isOpen = !menuPanel.classList.contains('hidden');
+          menuPanel.classList.toggle('hidden', isOpen);
+          menuTrigger.setAttribute('aria-expanded', String(!isOpen));
+        });
+        document.addEventListener('click', function (e) {
+          if (!document.getElementById('desktop-menu-dropdown-wrap').contains(e.target)) {
+            menuPanel.classList.add('hidden');
+            menuTrigger.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      const mobileCuisineToggle = document.getElementById('mobile-cuisine-toggle');
+      const mobileCuisineList = document.getElementById('mobile-cuisine-list');
+      if (mobileToggle && mobileDrawer) {
+        mobileToggle.addEventListener('click', function () {
+          const isOpen = !mobileDrawer.classList.contains('hidden');
+          mobileDrawer.classList.toggle('hidden', isOpen);
+          mobileToggle.setAttribute('aria-expanded', String(!isOpen));
+        });
+      }
+      if (mobileCuisineToggle && mobileCuisineList) {
+        mobileCuisineToggle.addEventListener('click', function () {
+          mobileCuisineList.classList.toggle('hidden');
+        });
+      }
+
+      const cart = {};
+      const cartDrawer = document.getElementById('cart-drawer');
+      const cartOpenBtn = document.getElementById('cart-open-btn');
+      const cartCloseBtn = document.getElementById('cart-close-btn');
+      const cartBadge = document.getElementById('cart-count-badge');
+      const cartItemsList = document.getElementById('cart-items-list');
+      const cartSubtotalEl = document.getElementById('cart-subtotal');
+      const cartTaxEl = document.getElementById('cart-tax');
+      const cartTotalEl = document.getElementById('cart-total');
+      const checkoutBtn = document.getElementById('checkout-btn');
+      const checkoutStatus = document.getElementById('checkout-status');
+
+      function renderCart() {
+        const items = Object.values(cart);
+        const totalQty = items.reduce((sum, item) => sum + item.qty, 0);
+        const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0);
+        const tax = Math.round(subtotal * 0.05);
+        const grandTotal = subtotal + tax;
+
+        cartBadge.querySelector('span').textContent = String(totalQty);
+        cartSubtotalEl.textContent = '₹' + subtotal;
+        cartTaxEl.textContent = '₹' + tax;
+        cartTotalEl.textContent = '₹' + grandTotal;
+        checkoutBtn.disabled = totalQty === 0;
+
+        if (items.length === 0) {
+          cartItemsList.innerHTML = '<p class="text-body-md text-light-on-surface-variant">Your cart is empty. Add a dish from Popular Dishes to start your order.</p>';
+          return;
+        }
+
+        cartItemsList.innerHTML = items.map(item => `
+          <div class="flex items-center justify-between gap-gutter-sm p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant">
+            <div>
+              <p class="font-title text-title-md text-light-on-surface">${item.name}</p>
+              <p class="text-body-md text-light-secondary tabular-nums">₹${item.price}</p>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" data-qty-dec="${item.id}" aria-label="Decrease quantity" class="w-8 h-8 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-lg">-</button>
+              <span class="w-6 text-center tabular-nums font-label text-label-lg">${item.qty}</span>
+              <button type="button" data-qty-inc="${item.id}" aria-label="Increase quantity" class="w-8 h-8 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-lg">+</button>
+            </div>
+          </div>
+        `).join('');
+
+        cartItemsList.querySelectorAll('[data-qty-dec]').forEach(btn => {
+          btn.addEventListener('click', function () {
+            const id = btn.getAttribute('data-qty-dec');
+            if (cart[id].qty > 1) cart[id].qty -= 1;
+            else delete cart[id];
+            renderCart();
+          });
+        });
+        cartItemsList.querySelectorAll('[data-qty-inc]').forEach(btn => {
+          btn.addEventListener('click', function () {
+            const id = btn.getAttribute('data-qty-inc');
+            cart[id].qty += 1;
+            renderCart();
+          });
+        });
+      }
+
+      document.querySelectorAll('[data-add-to-cart]').forEach(btn => {
+        btn.addEventListener('click', function () {
+          const id = btn.getAttribute('data-id');
+          const name = btn.getAttribute('data-name');
+          const price = Number(btn.getAttribute('data-price'));
+          if (!cart[id]) cart[id] = { id, name, price, qty: 0 };
+          cart[id].qty += 1;
+          renderCart();
+          cartDrawer.classList.remove('hidden');
+        });
+      });
+
+      cartOpenBtn.addEventListener('click', () => cartDrawer.classList.remove('hidden'));
+      cartCloseBtn.addEventListener('click', () => cartDrawer.classList.add('hidden'));
+      checkoutBtn.addEventListener('click', function () {
+        const orderId = 'CC-' + Math.floor(100000 + Math.random() * 900000);
+        checkoutStatus.textContent = 'Demo order ' + orderId + ' prepared. Connect backend checkout to complete payment.';
+        checkoutStatus.classList.remove('hidden');
+      });
+
+      const newsletterForm = document.getElementById('newsletter-form');
+      const newsletterEmail = document.getElementById('newsletter-email');
+      const newsletterFeedback = document.getElementById('newsletter-feedback');
+      if (newsletterForm) {
+        newsletterForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const val = newsletterEmail.value.trim();
+          newsletterFeedback.classList.remove('hidden', 'text-light-error', 'text-success');
+          if (!val || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+            newsletterFeedback.textContent = 'Please enter a valid email address.';
+            newsletterFeedback.classList.add('text-light-error');
+            return;
+          }
+          newsletterFeedback.textContent = 'Subscribed! Welcome to the Crave Culture Table.';
+          newsletterFeedback.classList.add('text-success');
+          newsletterEmail.value = '';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
